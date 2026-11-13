@@ -20,6 +20,7 @@ use Hirtz\Skeleton\Web\Application;
 use Hirtz\Skeleton\Widgets\Forms\Fields\Field;
 use Hirtz\Skeleton\Widgets\Grids\Columns\DataColumn;
 use Hirtz\Skeleton\Widgets\Widget;
+use Override;
 use yii\base\BootstrapInterface;
 use yii\base\Event;
 use yii\db\BaseActiveRecord;
@@ -29,6 +30,7 @@ class Bootstrap implements BootstrapInterface
     /**
      * @param Application<\Hirtz\Skeleton\Models\User> $app
      */
+    #[Override]
     public function bootstrap($app): void
     {
         EventHelper::on(
